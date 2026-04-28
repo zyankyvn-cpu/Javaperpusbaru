@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE jasperReport PUBLIC "-//JasperReports//DTD Report Design//EN"
+"http://jasperreports.sourceforge.net/dtds/jasperreport.dtd">
+
+<jasperReport name="laporan_peminjaman" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20">
+
+    <field name="kode_pinjam" class="java.lang.String"/>
+    <field name="no_anggota" class="java.lang.String"/>
+    <field name="id_petugas" class="java.lang.String"/>
+    <field name="kode_buku" class="java.lang.String"/>
+    <field name="tgl_pinjam" class="java.sql.Date"/>
+    <field name="tgl_kembali" class="java.sql.Date"/>
+    <field name="jumlah_buku" class="java.lang.Integer"/>
+
+    <title>
+        <band height="40">
+            <staticText>
+                <reportElement x="0" y="10" width="500" height="20"/>
+                <text><![CDATA[LAPORAN PEMINJAMAN]]></text>
+            </staticText>
+        </band>
+    </title>
+
+    <columnHeader>
+        <band height="20">
+            <staticText><reportElement x="0" y="0" width="80" height="20"/><text><![CDATA[Kode]]></text></staticText>
+            <staticText><reportElement x="80" y="0" width="80" height="20"/><text><![CDATA[Anggota]]></text></staticText>
+            <staticText><reportElement x="160" y="0" width="80" height="20"/><text><![CDATA[Petugas]]></text></staticText>
+            <staticText><reportElement x="240" y="0" width="80" height="20"/><text><![CDATA[Buku]]></text></staticText>
+            <staticText><reportElement x="320" y="0" width="80" height="20"/><text><![CDATA[Tgl Pinjam]]></text></staticText>
+            <staticText><reportElement x="400" y="0" width="80" height="20"/><text><![CDATA[Tgl Kembali]]></text></staticText>
+            <staticText><reportElement x="480" y="0" width="75" height="20"/><text><![CDATA[Jumlah]]></text></staticText>
+        </band>
+    </columnHeader>
+
+    <detail>
+        <band height="20">
+            <textField><reportElement x="0" y="0" width="80" height="20"/><textFieldExpression><![CDATA[$F{kode_pinjam}]]></textFieldExpression></textField>
+            <textField><reportElement x="80" y="0" width="80" height="20"/><textFieldExpression><![CDATA[$F{no_anggota}]]></textFieldExpression></textField>
+            <textField><reportElement x="160" y="0" width="80" height="20"/><textFieldExpression><![CDATA[$F{id_petugas}]]></textFieldExpression></textField>
+            <textField><reportElement x="240" y="0" width="80" height="20"/><textFieldExpression><![CDATA[$F{kode_buku}]]></textFieldExpression></textField>
+            <textField><reportElement x="320" y="0" width="80" height="20"/><textFieldExpression><![CDATA[$F{tgl_pinjam}]]></textFieldExpression></textField>
+            <textField><reportElement x="400" y="0" width="80" height="20"/><textFieldExpression><![CDATA[$F{tgl_kembali}]]></textFieldExpression></textField>
+            <textField><reportElement x="480" y="0" width="75" height="20"/><textFieldExpression><![CDATA[$F{jumlah_buku}]]></textFieldExpression></textField>
+        </band>
+    </detail>
+
+</jasperReport>
